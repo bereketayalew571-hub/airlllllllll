@@ -1,0 +1,409 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #222222;
+  line-height: 1.4;
+}
+
+.wrap {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 0 18px;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Top Logo Bar */
+.top-bar {
+  background-color: #ffffff;
+  padding: 12px 0;
+  border-bottom: 1px solid #f0f0f0;
+  position: sticky;
+  top: 0;
+  z-index: 15;
+}
+
+.top-bar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.et-brand {
+  text-decoration: none;
+  display: inline-flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.et-wing {
+  position: relative;
+  top: 3px;
+  left: 34px;
+}
+
+.et-word-en {
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: #8f1d22;
+  line-height: 1;
+  letter-spacing: -0.4px;
+}
+
+.et-word-am {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #16803c;
+  text-align: center;
+  margin-top: 2px;
+}
+
+.hamburger {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 6px;
+}
+
+.hamburger span {
+  display: block;
+  width: 24px;
+  height: 2.5px;
+  background-color: #222222;
+}
+
+.drawer-nav {
+  background-color: #fafafa;
+  border-top: 1px solid #ececec;
+  padding: 10px 0;
+}
+
+.drawer-nav .wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.drawer-nav a {
+  text-decoration: none;
+  color: #222222;
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+/* Main Content */
+.page-body {
+  padding-top: 22px;
+  padding-bottom: 32px;
+}
+
+.main-title {
+  font-size: 2.05rem;
+  font-weight: 400;
+  color: #222222;
+  line-height: 1.16;
+  margin-bottom: 24px;
+}
+
+.green-price {
+  color: #2e7d32;
+}
+
+/* Search Form Card */
+.search-card {
+  background-color: #ffffff;
+  border-radius: 6px;
+  padding: 18px 16px 20px;
+  box-shadow: 0 3px 14px rgba(0, 0, 0, 0.14);
+}
+
+.options-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.select-pill,
+.promo-pill {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  background-color: #ffffff;
+  border: 1px solid #3d8e41;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #222222;
+}
+
+.select-pill select {
+  appearance: none;
+  -webkit-appearance: none;
+  background: transparent;
+  border: none;
+  padding: 8px 26px 8px 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #222222;
+  cursor: pointer;
+}
+
+.promo-pill {
+  background: #ffffff;
+  padding: 8px 12px;
+  cursor: pointer;
+  gap: 6px;
+}
+
+.chev {
+  position: absolute;
+  right: 9px;
+  pointer-events: none;
+  font-size: 0.72rem;
+  color: #333333;
+}
+
+.promo-pill .chev {
+  position: static;
+}
+
+.promo-box {
+  margin-bottom: 12px;
+}
+
+.promo-box input {
+  width: 100%;
+  padding: 9px 12px;
+  border: 1px solid #9ca3af;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.field-box {
+  position: relative;
+  border: 1px solid #666666;
+  border-radius: 6px;
+  padding: 7px 32px 7px 12px;
+  margin-bottom: 12px;
+  background-color: #ffffff;
+}
+
+.field-box label {
+  display: block;
+  font-size: 0.75rem;
+  color: #4b5563;
+  margin-bottom: 2px;
+}
+
+.field-box input,
+.field-box select {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  color: #222222;
+  background: transparent;
+}
+
+.field-chev {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-20%);
+  color: #555555;
+  font-size: 0.8rem;
+  pointer-events: none;
+}
+
+.date-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.date-item {
+  margin-bottom: 0;
+  padding-right: 10px;
+}
+
+.date-item input {
+  font-size: 0.85rem;
+}
+
+.search-submit {
+  width: 100%;
+  background-color: #ffb300;
+  color: #111111;
+  border: none;
+  border-radius: 6px;
+  padding: 15px;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+}
+
+.search-submit:hover {
+  background-color: #f59e0b;
+}
+
+.summary-banner {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: 6px;
+  background-color: #f2fbf4;
+  border-left: 4px solid #2e7d32;
+  font-size: 0.9rem;
+}
+
+/* Deals & Routes */
+.section-space {
+  margin-top: 34px;
+}
+
+.sub-heading {
+  font-size: 1.65rem;
+  font-weight: 400;
+  color: #222222;
+  line-height: 1.22;
+  margin-bottom: 16px;
+}
+
+.cabin-box {
+  padding-right: 12px;
+  margin-bottom: 18px;
+}
+
+.deal-card {
+  background-color: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 3px 14px rgba(0, 0, 0, 0.14);
+}
+
+.deal-photo {
+  height: 165px;
+  background: linear-gradient(160deg, #9c7a4c 0%, #6b7243 55%, #3f4a2c 100%);
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+  padding: 12px;
+}
+
+.deal-badge {
+  background-color: rgba(17, 24, 39, 0.72);
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 4px 9px;
+  border-radius: 4px;
+}
+
+.deal-content {
+  padding: 18px 16px 20px;
+}
+
+.deal-title {
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: #222222;
+  line-height: 1.25;
+  margin-bottom: 8px;
+}
+
+.deal-date {
+  font-size: 0.92rem;
+  color: #374151;
+  margin-bottom: 14px;
+}
+
+.deal-fare-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  margin-bottom: 16px;
+}
+
+.fare-label {
+  font-size: 0.85rem;
+  color: #4b5563;
+}
+
+.fare-val {
+  font-size: 1.4rem;
+  color: #2e7d32;
+  font-weight: 600;
+}
+
+.fare-sub {
+  font-size: 0.82rem;
+  color: #374151;
+}
+
+.book-btn {
+  width: 100%;
+  background-color: #3a7d3e;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 14px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  cursor: pointer;
+}
+
+.book-btn:hover {
+  background-color: #2d6430;
+}
+
+.accordions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.acc-btn {
+  width: 100%;
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  padding: 14px 16px;
+  font-size: 1.25rem;
+  color: #222222;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.plus {
+  color: #2e7d32;
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.zone-box {
+  margin-top: 12px;
+  padding: 12px 14px;
+  background-color: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}

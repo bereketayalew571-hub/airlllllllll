@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ethiopian Airlines — Book Cheap Flights</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top-bar">
+    <div class="wrap top-bar-inner">
+      <a href="#" class="et-brand" aria-label="Ethiopian Airlines">
+        <svg class="et-wing" viewBox="0 0 64 26" width="54" height="22" aria-hidden="true">
+          <path d="M4 18 C20 6, 42 3, 60 8 C44 10, 26 14, 4 18 Z" fill="#16803c" />
+          <path d="M10 21 C26 12, 44 10, 62 12 C45 14, 28 18, 10 21 Z" fill="#f59e0b" />
+          <path d="M18 24 C32 18, 46 16, 60 17 C45 19, 32 22, 18 24 Z" fill="#c8102e" />
+        </svg>
+        <span class="et-word-en">Ethiopian</span>
+        <span class="et-word-am">የኢትዮጵያ</span>
+      </a>
+
+      <button type="button" class="hamburger" id="nav-toggle" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <nav class="drawer-nav hidden" id="drawer-nav">
+      <div class="wrap">
+        <a href="#search-area">Search Flights</a>
+        <a href="#deals-area">Top Destinations</a>
+        <a href="#routes-area">Destinations &amp; Routes</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="wrap page-body">
+    <section id="search-area">
+      <h1 class="main-title">
+        Book Cheap Flights with<br />
+        Ethiopian Airlines&trade; from<br />
+        <span class="green-price">ETB 12,371*</span>
+      </h1>
+
+      <form id="et-form" class="search-card">
+        <div class="options-row">
+          <div class="select-pill">
+            <select id="trip-type" aria-label="Trip Type">
+              <option value="Round Trip" selected>Round Trip</option>
+              <option value="One Way">One Way</option>
+            </select>
+            <span class="chev">&#9662;</span>
+          </div>
+
+          <div class="select-pill">
+            <select id="pax-class" aria-label="Passengers and Class">
+              <option value="1 Passenger(s), Economy Class" selected>1 Passenger(s), Economy Class</option>
+              <option value="2 Passenger(s), Economy Class">2 Passenger(s), Economy Class</option>
+              <option value="1 Passenger(s), Business Class">1 Passenger(s), Business Class</option>
+            </select>
+            <span class="chev">&#9662;</span>
+          </div>
+
+          <button type="button" id="promo-toggle" class="promo-pill">
+            Promo Code <span class="chev">&#9662;</span>
+          </button>
+        </div>
+
+        <div id="promo-box" class="promo-box hidden">
+          <input type="text" id="promo-input" placeholder="Promo code (e.g. SHEBA2026)" />
+        </div>
+
+        <div class="field-box">
+          <label for="from-field">From</label>
+          <input type="text" id="from-field" list="city-list" placeholder="Origin" required />
+          <span class="field-chev">&#9662;</span>
+        </div>
+
+        <div class="field-box">
+          <label for="to-field">To</label>
+          <input type="text" id="to-field" list="city-list" placeholder="Destination" required />
+          <span class="field-chev">&#9662;</span>
+        </div>
+
+        <datalist id="city-list">
+          <option value="Addis Ababa (ADD)"></option>
+          <option value="Bahir Dar (BJR)"></option>
+          <option value="Nairobi (NBO)"></option>
+          <option value="Arba Minch (AMH)"></option>
+          <option value="Jinka (BCO)"></option>
+          <option value="Zanzibar (ZNZ)"></option>
+          <option value="Hawassa (AWA)"></option>
+          <option value="Dire Dawa (DIR)"></option>
+          <option value="Dubai (DXB)"></option>
+        </datalist>
+
+        <div class="date-pair">
+          <div class="field-box date-item">
+            <label for="depart-input">Departure</label>
+            <input type="date" id="depart-input" value="2026-12-05" required />
+          </div>
+
+          <div class="field-box date-item" id="return-item">
+            <label for="return-input">Return</label>
+            <input type="date" id="return-input" value="2026-12-12" />
+          </div>
+        </div>
+
+        <button type="submit" class="search-submit">SEARCH</button>
+      </form>
+
+      <div id="trip-summary" class="summary-banner hidden"></div>
+    </section>
+
+    <section id="deals-area" class="section-space">
+      <h2 class="sub-heading">
+        Find the Cheapest Fares to<br />
+        Top Destinations
+      </h2>
+
+      <div class="field-box cabin-box">
+        <label for="cabin-filter">Cabin Class</label>
+        <select id="cabin-filter">
+          <option value="Economy" selected>Economy</option>
+          <option value="Business">Business</option>
+        </select>
+      </div>
+
+      <article class="deal-card">
+        <div class="deal-photo" aria-hidden="true">
+          <span class="deal-badge">ADD &rarr; NBO</span>
+        </div>
+
+        <div class="deal-content">
+          <h3 class="deal-title">
+            Addis Ababa (ADD) to<br />
+            Nairobi (NBO)
+          </h3>
+          <p class="deal-date">Dec 4, 2026 - Dec 9, 2026</p>
+
+          <div class="deal-fare-right">
+            <span class="fare-label">From</span>
+            <strong class="fare-val">ETB 111,646*</strong>
+            <span class="fare-sub">Viewed: 5 hours ago</span>
+            <span class="fare-sub">Round-trip | Economy</span>
+          </div>
+
+          <button
+            type="button"
+            class="book-btn"
+            data-from="Addis Ababa (ADD)"
+            data-to="Nairobi (NBO)"
+            data-dates="Dec 4, 2026 - Dec 9, 2026"
+            data-fare="ETB 111,646*"
+          >
+            BOOK NOW
+          </button>
+        </div>
+      </article>
+    </section>
+
+    <section id="routes-area" class="section-space">
+      <h2 class="sub-heading">
+        Ethiopian Airlines&trade; -<br />
+        Destinations &amp; Routes
+      </h2>
+
+      <div class="accordions">
+        <button type="button" class="acc-btn" data-zone="Africa">
+          <span class="plus">+</span> Africa
+        </button>
+        <button type="button" class="acc-btn" data-zone="Asia-Pacific">
+          <span class="plus">+</span> Asia-Pacific
+        </button>
+        <button type="button" class="acc-btn" data-zone="Europe">
+          <span class="plus">+</span> Europe
+        </button>
+        <button type="button" class="acc-btn" data-zone="The Americas">
+          <span class="plus">+</span> The Americas
+        </button>
+        <button type="button" class="acc-btn" data-zone="The Middle East">
+          <span class="plus">+</span> The Middle East
+        </button>
+      </div>
+
+      <div id="zone-output" class="zone-box hidden"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
